@@ -21,7 +21,7 @@ Every program includes:
 | Chapter | Topic | Programs | Status |
 |---|---|---:|---|
 | 01 | [Basics, Input/Output and Variables](01-Basics-Input-Output-Variables/) | 50 | In progress — 30 uploaded |
-| 02 | If-Else and Switch Statement | 45 | Planned |
+| 02 | [If-Else and Switch Statement](02-If-Else-and-Switch-Statement/) | 45 | ✅ Done |
 | 03 | Loops | 50 | Planned |
 | 04 | Arrays | 45 | Planned |
 | 05 | Structures | 25 | Planned |
