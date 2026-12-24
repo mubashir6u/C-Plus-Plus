@@ -12,6 +12,11 @@ Every program includes:
 - verification that it **compiles and runs** with `g++ -std=c++17`
 
 > All 7 chapters and 275 programs are complete.
+
+> Continue with the companion repository
+> [Object-Oriented Programming in C++](https://github.com/mubashir6u/Object-Oriented-Programming-in-C-Plus-Plus)
+> for 250 OOP programs: classes, constructors, inheritance, polymorphism,
+> operator overloading, templates, exception handling, file handling and STL.
 > Object-Oriented Programming programs live in the companion repository
 > **Object-Oriented Programming in C++**.
 
