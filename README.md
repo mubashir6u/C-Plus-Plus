@@ -1,7 +1,7 @@
 # C++ Programming
 
 A chapter-wise collection of **275 C++ practice programs**, from the very
-basics to file handling and STL: input/output, variables, operators,
+basics to pointers: input/output, variables, operators,
 if-else and switch, loops, arrays, structures, functions and pointers.
 
 Every program includes:
@@ -11,8 +11,7 @@ Every program includes:
 - clean, student-friendly code with meaningful variable names
 - verification that it **compiles and runs** with `g++ -std=c++17`
 
-> This collection is being added chapter by chapter. Chapters are being added
-> one by one following the roadmap below.
+> All 7 chapters and 275 programs are complete.
 > Object-Oriented Programming programs live in the companion repository
 > **Object-Oriented Programming in C++**.
 
@@ -25,8 +24,8 @@ Every program includes:
 | 03 | [Loops](03-Loops/) | 50 | ✅ Done |
 | 04 | [Arrays](04-Arrays/) | 45 | ✅ Done |
 | 05 | [Structures](05-Structures/) | 25 | ✅ Done |
-| 06 | Functions | 35 | Planned |
-| 07 | Pointers | 25 | Planned |
+| 06 | [Functions](06-Functions/) | 35 | ✅ Done |
+| 07 | [Pointers](07-Pointers/) | 25 | ✅ Done |
 | | **Total** | **275** | |
 
 ## How to compile and run any program
